@@ -1,0 +1,17 @@
+{
+  "name": "gulp-image-converter",
+  "version": "1.0.0",
+  "description": "Local Gulp-based image converter with configurable resize, fit modes, and multi-format output.",
+  "author": "GEST",
+  "scripts": {
+    "images:watch": "gulp --watch images",
+    "images": "gulp images"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "gulp": "^5.0.1",
+    "gulp-scale-images": "^3.0.3"
+  }
+}
