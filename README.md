@@ -43,7 +43,7 @@ Ein lokales [gulp.js-Tool](https://gulpjs.com/) zur einfachen Bildkonvertierung.
 
 Repository klonen:
 ```bash
-git clone <DEIN_REPO_URL>
+git clone git@github.com:GeorgStrassberger/gulp-image-converter.git
 ```
 In das Projekt wechseln:
 ```bash
@@ -206,4 +206,3 @@ example_img.620w-460h.jpeg
 ```
 
 ---
-
